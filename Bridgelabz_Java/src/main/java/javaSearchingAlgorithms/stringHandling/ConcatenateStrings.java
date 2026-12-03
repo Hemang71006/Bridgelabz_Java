@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.stringBuffer;
+package javaSearchingAlgorithms.stringHandling;
 
 /**
  * Problem 1 (Concatenate Strings Using StringBuffer)

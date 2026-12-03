@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.stringBuffer;
+package javaSearchingAlgorithms.stringHandling;
 
 /**
  * Problem 2 (Compare StringBuffer with StringBuilder)

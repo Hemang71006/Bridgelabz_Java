@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.stringBuilder;
+package javaSearchingAlgorithms.stringHandling;
 
 /**
  * Problem 1 (Reverse a String Using StringBuilder)

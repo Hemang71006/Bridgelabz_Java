@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.stringBuilder;
+package javaSearchingAlgorithms.stringHandling;
 
 import java.util.HashSet;
 
