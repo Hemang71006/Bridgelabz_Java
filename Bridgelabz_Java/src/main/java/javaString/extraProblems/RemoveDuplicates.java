@@ -1,4 +1,4 @@
-package javaString.extras;
+package javaString.extraProblems;
 
 /**
  * Problem 4 - Remove Duplicates from a String

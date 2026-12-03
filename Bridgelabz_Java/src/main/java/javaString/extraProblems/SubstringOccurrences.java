@@ -1,4 +1,4 @@
-package javaString.extras;
+package javaString.extraProblems;
 
 /**
  * Problem 6 - Find Substring Occurrences

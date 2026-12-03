@@ -1,4 +1,4 @@
-package javaString.extras;
+package javaString.extraProblems;
 
 /**
  * Problem 5 - Find the Longest Word in a Sentence

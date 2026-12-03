@@ -1,4 +1,4 @@
-package javaString.extras;
+package javaString.extraProblems;
 
 /**
  * Problem 7 - Toggle Case of Characters

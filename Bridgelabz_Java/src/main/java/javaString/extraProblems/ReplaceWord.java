@@ -1,4 +1,4 @@
-package javaString.extras;
+package javaString.extraProblems;
 
 /**
  * Problem 12 - Replace a Word in a Sentence
