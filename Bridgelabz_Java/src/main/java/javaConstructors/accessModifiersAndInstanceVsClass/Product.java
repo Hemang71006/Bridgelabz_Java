@@ -1,4 +1,4 @@
-package javaConstructors.instanceVsClass;
+package javaConstructors.accessModifiersAndInstanceVsClass;
 
 /**
  * Problem 1 (GCR — Instance vs. Class Variables and Methods)

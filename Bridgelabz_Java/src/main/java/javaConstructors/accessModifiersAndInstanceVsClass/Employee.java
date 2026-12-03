@@ -1,4 +1,4 @@
-package javaConstructors.accessModifiers;
+package javaConstructors.accessModifiersAndInstanceVsClass;
 
 /**
  * Problem 4 (GCR — Access Modifiers)
