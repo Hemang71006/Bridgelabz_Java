@@ -23,7 +23,7 @@ public class UC9EmailSamples {
         // Validate each email and print its result.
         for (String email : emailSamples) {
             System.out.println(email + " -> "
-                    + UC1toUC8UserRegistration.validateEmail(email));
+                    + UC3Email.validateEmail(email));
         }
     }
 }

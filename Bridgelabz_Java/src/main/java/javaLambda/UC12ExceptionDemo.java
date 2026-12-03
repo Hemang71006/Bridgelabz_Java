@@ -14,7 +14,7 @@ public class UC12ExceptionDemo {
     public static void validateFirstNameOrThrow(String firstName)
             throws UC12UserRegistrationException {
 
-        if (!UC1toUC8UserRegistration.validateName(firstName)) {
+        if (!UC1FirstName.validateFirstName(firstName)) {
             throw new UC12UserRegistrationException("Invalid first name");
         }
     }
