@@ -369,7 +369,7 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 **What I have done**
 - Set up the repository with main, develop and feature branches
 - Completed the Java programming assignment
-  (feature/coreProgramming > javaProgrammingElements)
+  (feature/core-programming > javaProgrammingElements)
 
 **What I will do**
 - Learn more Java concepts
