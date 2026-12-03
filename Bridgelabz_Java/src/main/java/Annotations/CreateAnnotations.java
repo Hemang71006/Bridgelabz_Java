@@ -18,25 +18,6 @@ package Annotations;
  * Date: 09/10/2026
  */
 
-/*
- * Create Custom Annotation Demo
- * Problem Statement:
- * Define a custom method-level annotation @MethodInfo with metadata attributes
- * (author, date, revision, comments) and apply it to a method.
- *
- * Approach:
- * 1. Annotate @MethodInfo with meta-annotations:
- *    - @Documented: includes the annotation in Javadoc output.
- *    - @Target(ElementType.METHOD): restricts usage to methods only.
- *    - @Retention(RetentionPolicy.RUNTIME): retains metadata at runtime for reflection.
- *    - @Inherited: applies only to class-level (TYPE) annotations (no effect on METHOD).
- * 2. Provide default values for optional elements and require date().
- * 3. Apply @MethodInfo to sayHello().
- *
- * Name: Hemang
- * Date: 09/10/2026
- */
-
 import java.lang.annotation.Documented;
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Inherited;
