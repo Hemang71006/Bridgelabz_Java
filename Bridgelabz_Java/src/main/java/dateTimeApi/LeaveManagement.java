@@ -42,6 +42,7 @@ public class LeaveManagement {
         this.startDate = startDate;
         this.endDate = endDate;
         this.leaveBalance = leaveBalance;
+        // Treat a missing holiday collection as an empty calendar.
         this.holidays = holidays != null ? holidays : new HashSet<>();
     }
 
@@ -92,12 +93,14 @@ public class LeaveManagement {
     }
 
     public long calculateTotalCalendarDays() {
+        // Add one because the leave range includes both its start and end dates.
         return ChronoUnit.DAYS.between(startDate, endDate) + 1;
     }
 
     public int calculateWorkingDays() {
         int workingDays = 0;
         LocalDate current = startDate;
+        // Count only weekdays that are not listed as company holidays.
         while (!current.isAfter(endDate)) {
             DayOfWeek dayOfWeek = current.getDayOfWeek();
             boolean isWeekend = (dayOfWeek == DayOfWeek.SATURDAY || dayOfWeek == DayOfWeek.SUNDAY);
@@ -150,6 +153,7 @@ public class LeaveManagement {
             System.out.println("None");
         }
 
+        // Deduct chargeable working days and compare them with the available balance.
         int leaveDeducted = workingDays;
         int leaveBalanceAfter = leaveBalance - leaveDeducted;
         String status = (leaveBalance >= leaveDeducted) ? "APPROVED" : "REJECTED";
@@ -217,6 +221,7 @@ public class LeaveManagement {
             numHolidays = 0;
         }
 
+        // A set prevents the same holiday date from being counted more than once.
         Set<LocalDate> holidays = new LinkedHashSet<>();
         for (int i = 0; i < numHolidays; i++) {
             System.out.print("Holiday " + (i + 1) + " (yyyy-MM-dd): ");

@@ -23,6 +23,7 @@ public class CustomerAgeVerification {
     private static final int MINIMUM_AGE = 18;
     private static final int MAXIMUM_AGE = 120;
 
+    // Keep age and eligibility results consistent by using a fixed reference date.
     private static final LocalDate REFERENCE_DATE = LocalDate.of(2026, 12, 2);
 
     private String customerName;
@@ -48,6 +49,7 @@ public class CustomerAgeVerification {
             System.out.println("Error: Date of birth is invalid.");
             return false;
         }
+        // A birth date after the reference date is not valid for age calculation.
         if (!dateOfBirth.isBefore(referenceDate) && !dateOfBirth.equals(referenceDate)) {
             System.out.println("Error: Invalid future DOB. Date of birth cannot be in the future.");
             return false;
@@ -71,11 +73,13 @@ public class CustomerAgeVerification {
     public LocalDate calculateNextBirthday() {
         LocalDate nextBirthday = dateOfBirth.withYear(referenceDate.getYear());
 
+        // Use February 28 when a leap-day birthday falls in a non-leap year.
         if (dateOfBirth.getMonth() == java.time.Month.FEBRUARY && dateOfBirth.getDayOfMonth() == 29
             && !Year.isLeap(referenceDate.getYear())) {
             nextBirthday = LocalDate.of(referenceDate.getYear(), java.time.Month.FEBRUARY, 28);
         }
 
+        // Move to next year if this year's birthday has already passed.
         if (!nextBirthday.isAfter(referenceDate) && !nextBirthday.equals(referenceDate)) {
             nextBirthday = nextBirthday.plusYears(1);
             if (dateOfBirth.getMonth() == java.time.Month.FEBRUARY && dateOfBirth.getDayOfMonth() == 29
@@ -121,6 +125,7 @@ public class CustomerAgeVerification {
         String customerName = scanner.nextLine().trim();
 
         LocalDate dateOfBirth = null;
+        // Continue asking until the entered birth date matches the expected format.
         while (dateOfBirth == null) {
             System.out.print("Date of Birth (yyyy-MM-dd): ");
             String dateInput = scanner.nextLine().trim();
@@ -135,6 +140,7 @@ public class CustomerAgeVerification {
 
         CustomerAgeVerification customer = new CustomerAgeVerification(customerName, dateOfBirth, REFERENCE_DATE);
 
+        // Calculate and report eligibility only after validating the customer data.
         if (customer.isValid()) {
             customer.displayReport();
         }

@@ -28,6 +28,7 @@ public class EventCountdown {
         this.eventName = eventName;
         this.registrationDate = registrationDate;
         this.daysUntilEvent = daysUntilEvent;
+        // Calculate the event date by adding the requested number of calendar days.
         this.eventDate = registrationDate.plusDays(daysUntilEvent);
     }
 
@@ -45,6 +46,7 @@ public class EventCountdown {
             System.out.println("Error: Registration date is invalid.");
             return false;
         }
+        // Limit the countdown to a positive interval within one year.
         if (daysUntilEvent < 1 || daysUntilEvent > 365) {
             System.out.println("Error: Days until event must be between 1 and 365 inclusive.");
             return false;
@@ -77,6 +79,7 @@ public class EventCountdown {
         String eventName = scanner.nextLine().trim();
 
         LocalDate registrationDate = null;
+        // Retry date parsing until the user enters a valid calendar date.
         while (registrationDate == null) {
             System.out.print("Registration Date (yyyy-MM-dd): ");
             String dateInput = scanner.nextLine().trim();
@@ -102,6 +105,7 @@ public class EventCountdown {
 
         EventCountdown event = new EventCountdown(eventName, registrationDate, daysUntilEvent);
 
+        // Show event details only when the name, date, and countdown are valid.
         if (event.isValid()) {
             event.displayDetails();
         }

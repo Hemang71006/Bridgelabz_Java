@@ -96,6 +96,7 @@ public class RailwayReservation {
             return false;
         }
 
+        // Track train IDs to reject duplicate legs in the itinerary.
         Set<String> trainNumbers = new java.util.HashSet<>();
         for (TrainSchedule train : trains) {
             if (!train.isValid()) {
@@ -118,6 +119,7 @@ public class RailwayReservation {
             return false;
         }
 
+        // Validate each connection's station and transfer time against the previous train.
         for (int i = 1; i < trains.size(); i++) {
             TrainSchedule prev = trains.get(i - 1);
             TrainSchedule curr = trains.get(i);
@@ -167,6 +169,7 @@ public class RailwayReservation {
             Duration trainDuration = train.getTrainDuration();
             long trainHours = trainDuration.toHours();
             System.out.println("Train Duration: " + trainHours + " Hours");
+            // Accumulate time spent travelling separately from connection waiting time.
             totalTrainDuration = totalTrainDuration.plus(trainDuration);
 
             if (i < trains.size() - 1) {
@@ -226,6 +229,7 @@ public class RailwayReservation {
             numTrains = 0;
         }
 
+        // Collect each train leg so the complete route can be validated afterward.
         for (int i = 0; i < numTrains; i++) {
             System.out.println("Train " + (i + 1) + ":");
             System.out.print("  Train Number: ");

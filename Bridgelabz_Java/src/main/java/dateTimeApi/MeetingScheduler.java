@@ -35,6 +35,7 @@ class Meeting {
     public LocalDateTime getEndDateTime() { return endDateTime; }
 
     public boolean overlaps(Meeting other) {
+        // Strict comparisons allow one meeting to start exactly when another ends.
         return this.startDateTime.isBefore(other.endDateTime) && other.startDateTime.isBefore(this.endDateTime);
     }
 
@@ -100,6 +101,7 @@ public class MeetingScheduler {
 
     public List<Meeting> findConflicts(Meeting newMeeting) {
         List<Meeting> conflicts = new ArrayList<>();
+        // Compare the requested interval with every meeting already on the schedule.
         for (Meeting meeting : meetings) {
             if (meeting.overlaps(newMeeting)) {
                 conflicts.add(meeting);
@@ -128,6 +130,7 @@ public class MeetingScheduler {
             return false;
         }
         meetings.add(newMeeting);
+        // Keep meetings ordered so the schedule and free-slot report are chronological.
         Collections.sort(meetings, Comparator.comparing(Meeting::getStartDateTime));
         System.out.println("Status: BOOKED");
         System.out.println();
@@ -139,6 +142,7 @@ public class MeetingScheduler {
         System.out.println("Free Time Slots (09:00 - 18:00):");
         DateTimeFormatter timeFormatter = DateTimeFormatter.ofPattern("HH:mm");
         LocalDateTime current = LocalDateTime.of(meetingDate, WORK_START);
+        // Advance the cursor to each meeting end to find gaps in the workday.
         for (Meeting meeting : meetings) {
             if (meeting.getStartDateTime().isAfter(current)) {
                 System.out.println(current.toLocalTime().format(timeFormatter) + " - " + meeting.getStartDateTime().toLocalTime().format(timeFormatter));
@@ -254,6 +258,7 @@ public class MeetingScheduler {
             }
         }
 
+        // Sort valid existing meetings before displaying or checking the new booking.
         Collections.sort(scheduler.getMeetings(), Comparator.comparing(Meeting::getStartDateTime));
 
         System.out.println();

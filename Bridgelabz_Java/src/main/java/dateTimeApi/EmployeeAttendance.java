@@ -68,6 +68,7 @@ public class EmployeeAttendance {
             System.out.println("Error: Invalid check-out time. Check-out must be after check-in.");
             return false;
         }
+        // Check the elapsed shift length against the configured maximum.
         Duration duration = Duration.between(checkInTime, checkOutTime);
         long hours = duration.toHours();
         if (hours > MAX_WORKING_HOURS) {
@@ -135,6 +136,7 @@ public class EmployeeAttendance {
         String employeeName = scanner.nextLine().trim();
 
         LocalDate attendanceDate = null;
+        // Keep prompting until the date matches the required input format.
         while (attendanceDate == null) {
             System.out.print("Attendance Date (yyyy-MM-dd): ");
             String dateInput = scanner.nextLine().trim();
@@ -171,6 +173,7 @@ public class EmployeeAttendance {
 
         EmployeeAttendance attendance = new EmployeeAttendance(employeeId, employeeName, attendanceDate, checkInTime, checkOutTime);
 
+        // Display a report only after all attendance values pass validation.
         if (attendance.isValid()) {
             attendance.displayReport();
         }

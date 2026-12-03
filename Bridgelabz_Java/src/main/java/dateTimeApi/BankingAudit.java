@@ -33,6 +33,7 @@ class BankTransaction {
         this.customerId = customerId;
         this.amount = amount;
         this.localDateTime = localDateTime;
+        // Store an absolute timestamp so transactions from different zones are comparable.
         this.instant = localDateTime.toInstant();
     }
 
@@ -69,6 +70,7 @@ public class BankingAudit {
     public ZoneId getDisplayZone() { return displayZone; }
 
     public boolean addTransaction(BankTransaction transaction) {
+        // Reject repeated identifiers before adding another audit entry.
         for (BankTransaction existing : transactions) {
             if (existing.getTransactionId().equals(transaction.getTransactionId())) {
                 System.out.println("Error: Duplicate transaction ID " + transaction.getTransactionId());
@@ -88,6 +90,7 @@ public class BankingAudit {
     }
 
     public void sortTransactions() {
+        // Sort by absolute time, not by each transaction's local clock reading.
         Collections.sort(transactions, Comparator.comparing(BankTransaction::getInstant));
     }
 
@@ -102,6 +105,7 @@ public class BankingAudit {
         System.out.println();
         System.out.println("Close transaction pairs (<= 5 minutes):");
         boolean found = false;
+        // Check every distinct pair after sorting to locate transactions close in time.
         for (int i = 0; i < transactions.size(); i++) {
             for (int j = i + 1; j < transactions.size(); j++) {
                 long diffMinutes = Duration.between(transactions.get(i).getInstant(), transactions.get(j).getInstant()).abs().toMinutes();
@@ -197,10 +201,12 @@ public class BankingAudit {
             }
             ZonedDateTime localDateTime = null;
             try {
+                // First parse the combined timestamp and zone representation.
                 localDateTime = ZonedDateTime.parse(parts[3].trim() + "|" + parts[4].trim(),
                     DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss|zzzz"));
             } catch (Exception e) {
                 try {
+                    // Fall back to parsing the local timestamp and applying its zone separately.
                     ZoneId zone = ZoneId.of(parts[4].trim());
                     localDateTime = LocalDateTime.parse(parts[3].trim(), INPUT_FORMATTER).atZone(zone);
                 } catch (Exception ex) {

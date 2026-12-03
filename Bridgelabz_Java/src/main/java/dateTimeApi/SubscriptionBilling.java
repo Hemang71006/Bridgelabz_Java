@@ -73,6 +73,7 @@ public class SubscriptionBilling {
 
     public void calculateExpiryDate() {
         int monthsToAdd;
+        // Convert each supported plan into its calendar-month billing period.
         switch (plan.toUpperCase()) {
             case "MONTHLY": monthsToAdd = 1; break;
             case "QUARTERLY": monthsToAdd = 3; break;
@@ -83,11 +84,13 @@ public class SubscriptionBilling {
     }
 
     public long calculateRemainingDays() {
+        // A negative result indicates the subscription has already expired.
         return ChronoUnit.DAYS.between(currentDate, expiryDate);
     }
 
     public String determineStatus() {
         long remainingDays = calculateRemainingDays();
+        // Use the remaining calendar days to select the subscription status.
         if (remainingDays < 0) {
             return "EXPIRED";
         } else if (remainingDays <= 7) {
@@ -167,6 +170,7 @@ public class SubscriptionBilling {
         SubscriptionBilling subscription = new SubscriptionBilling(customerId, customerName, startDate, plan, currentDate);
 
         if (subscription.isValid()) {
+            // Calculate expiry before generating the report fields that depend on it.
             subscription.calculateExpiryDate();
             subscription.displayReport();
         }

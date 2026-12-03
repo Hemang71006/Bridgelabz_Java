@@ -59,6 +59,7 @@ public class MovieTicketBooking {
             System.out.println("Error: Starting time is invalid.");
             return false;
         }
+        // Convert both duration fields to minutes for a single range check.
         int totalMinutes = durationHours * 60 + durationMinutes;
         if (totalMinutes < MIN_DURATION_MINUTES || totalMinutes > MAX_DURATION_MINUTES) {
             System.out.println("Error: Invalid duration. Duration must be between 1 and 300 minutes.");
@@ -72,6 +73,7 @@ public class MovieTicketBooking {
     }
 
     public LocalDateTime calculateEndingDateTime() {
+        // Adding a Duration to LocalDateTime naturally carries long shows into the next day.
         LocalDateTime startDateTime = LocalDateTime.of(startingDate, startingTime);
         Duration duration = Duration.ofMinutes(durationHours * 60L + durationMinutes);
         return startDateTime.plus(duration);
@@ -111,6 +113,7 @@ public class MovieTicketBooking {
         String movieName = scanner.nextLine().trim();
 
         LocalDate startingDate = null;
+        // Parse the show date separately so invalid input can be requested again.
         while (startingDate == null) {
             System.out.print("Starting Date (yyyy-MM-dd): ");
             String dateInput = scanner.nextLine().trim();
@@ -158,6 +161,7 @@ public class MovieTicketBooking {
 
         MovieTicketBooking booking = new MovieTicketBooking(movieName, startingDate, startingTime, durationHours, durationMinutes);
 
+        // Display the schedule only when the title, start time, and duration are valid.
         if (booking.isValid()) {
             booking.displaySchedule();
         }

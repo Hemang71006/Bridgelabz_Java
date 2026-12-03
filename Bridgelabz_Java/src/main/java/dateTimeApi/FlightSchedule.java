@@ -91,6 +91,7 @@ public class FlightSchedule {
             System.out.println("Error: Invalid destination time zone.");
             return false;
         }
+        // Validate the flight length as one total-minute value.
         int totalMinutes = durationHours * 60 + durationMinutes;
         if (totalMinutes < MIN_DURATION_MINUTES || totalMinutes > MAX_DURATION_MINUTES) {
             System.out.println("Error: Invalid duration. Flight duration must be between 30 minutes and 24 hours.");
@@ -108,11 +109,13 @@ public class FlightSchedule {
     }
 
     public Instant getArrivalInstant() {
+        // Add elapsed flight time to the absolute departure instant.
         Duration duration = Duration.ofMinutes(durationHours * 60L + durationMinutes);
         return getDepartureInstant().plus(duration);
     }
 
     public ZonedDateTime getArrivalZonedDateTime() {
+        // Convert the arrival instant into the destination's local time zone.
         return getArrivalInstant().atZone(destinationZone);
     }
 
@@ -158,6 +161,7 @@ public class FlightSchedule {
         String departureCity = scanner.nextLine().trim();
 
         ZoneId departureZone = null;
+        // Re-prompt when the supplied zone is not a recognized IANA zone ID.
         while (departureZone == null) {
             System.out.print("Departure Zone (e.g., Asia/Kolkata): ");
             String zoneInput = scanner.nextLine().trim();
@@ -232,6 +236,7 @@ public class FlightSchedule {
                 departureDate, departureTime, destinationCity, destinationZone,
                 durationHours, durationMinutes);
 
+        // Print the schedule only after both time zones and the flight data validate.
         if (flight.isValid()) {
             flight.displayDetails();
         }
