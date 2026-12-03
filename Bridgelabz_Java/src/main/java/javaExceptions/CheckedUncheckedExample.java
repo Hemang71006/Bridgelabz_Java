@@ -1,4 +1,4 @@
-package javaExceptions.exceptionHandlingApplications;
+package javaExceptions;
 
 import java.io.IOException;
 

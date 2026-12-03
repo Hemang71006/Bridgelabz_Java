@@ -1,4 +1,4 @@
-package javaExceptions.exceptionHandlingBasics;
+package javaExceptions;
 
 import java.util.Scanner;
 

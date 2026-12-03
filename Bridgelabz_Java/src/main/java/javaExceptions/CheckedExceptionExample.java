@@ -1,4 +1,4 @@
-package javaExceptions.exceptionHandlingBasics;
+package javaExceptions;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -18,7 +18,7 @@ public class CheckedExceptionExample {
 
         // Try-with-resources automatically closes the reader.
         try (BufferedReader reader =
-                     new BufferedReader(new FileReader("Bridgelabz_Java/src/main/java/javaExceptions/exceptionHandlingBasics/data.txt"))) {
+                     new BufferedReader(new FileReader("Bridgelabz_Java/src/main/java/javaExceptions/data.txt"))) {
 
             String line;
 

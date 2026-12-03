@@ -1,4 +1,4 @@
-package javaExceptions.advancedExceptionHandling;
+package javaExceptions;
 
 import java.io.IOException;
 

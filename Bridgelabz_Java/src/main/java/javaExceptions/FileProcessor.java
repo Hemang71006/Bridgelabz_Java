@@ -1,4 +1,4 @@
-package javaExceptions.exceptionHandlingApplications;
+package javaExceptions;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -47,6 +47,6 @@ public class FileProcessor {
 
         // Provide the names of files to process.
         FileProcessor processor = new FileProcessor();
-        processor.processFiles(List.of("Bridgelabz_Java/src/main/java/javaExceptions/exceptionHandlingApplications/first.txt", "Bridgelabz_Java/src/main/java/javaExceptions/exceptionHandlingApplications/second.txt"));
+        processor.processFiles(List.of("Bridgelabz_Java/src/main/java/javaExceptions/first.txt", "Bridgelabz_Java/src/main/java/javaExceptions/second.txt"));
     }
 }

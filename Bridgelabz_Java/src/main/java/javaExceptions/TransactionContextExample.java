@@ -1,4 +1,4 @@
-package javaExceptions.exceptionHandlingApplications;
+package javaExceptions;
 
 /**
  * Problem Statement:

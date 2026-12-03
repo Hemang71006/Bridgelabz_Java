@@ -1,4 +1,4 @@
-package javaExceptions.exceptionHandlingApplications;
+package javaExceptions;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
@@ -22,11 +22,11 @@ public class CombineFilesExample {
         // Open both input files and the output file together.
         try (
                 BufferedReader reader1 =
-                        new BufferedReader(new FileReader("Bridgelabz_Java/src/main/java/javaExceptions/exceptionHandlingApplications/input1.txt"));
+                        new BufferedReader(new FileReader("Bridgelabz_Java/src/main/java/javaExceptions/input1.txt"));
                 BufferedReader reader2 =
-                        new BufferedReader(new FileReader("Bridgelabz_Java/src/main/java/javaExceptions/exceptionHandlingApplications/input2.txt"));
+                        new BufferedReader(new FileReader("Bridgelabz_Java/src/main/java/javaExceptions/input2.txt"));
                 BufferedWriter writer =
-                        new BufferedWriter(new FileWriter("Bridgelabz_Java/src/main/java/javaExceptions/exceptionHandlingApplications/combined.txt"))
+                        new BufferedWriter(new FileWriter("Bridgelabz_Java/src/main/java/javaExceptions/combined.txt"))
         ) {
             String line;
 

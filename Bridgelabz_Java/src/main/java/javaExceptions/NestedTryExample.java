@@ -1,4 +1,4 @@
-package javaExceptions.advancedExceptionHandling;
+package javaExceptions;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -53,6 +53,6 @@ public class NestedTryExample {
         NestedTryExample example = new NestedTryExample();
 
         // Read and process the file.
-        example.readFile("Bridgelabz_Java/src/main/java/javaExceptions/advancedExceptionHandling/example.txt");
+        example.readFile("Bridgelabz_Java/src/main/java/javaExceptions/example.txt");
     }
 }

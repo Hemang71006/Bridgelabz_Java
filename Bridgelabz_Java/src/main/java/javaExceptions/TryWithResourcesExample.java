@@ -1,4 +1,4 @@
-package javaExceptions.exceptionHandlingBasics;
+package javaExceptions;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
@@ -19,7 +19,7 @@ public class TryWithResourcesExample {
 
         // Try-with-resources automatically closes the reader.
         try (BufferedReader reader =
-                     new BufferedReader(new FileReader("Bridgelabz_Java/src/main/java/javaExceptions/exceptionHandlingBasics/info.txt"))) {
+                     new BufferedReader(new FileReader("Bridgelabz_Java/src/main/java/javaExceptions/info.txt"))) {
 
             // Read only the first line of the file.
             String firstLine = reader.readLine();
