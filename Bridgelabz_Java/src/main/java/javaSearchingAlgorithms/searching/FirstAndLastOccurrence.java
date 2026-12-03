@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.binarySearch;
+package javaSearchingAlgorithms.searching;
 
 /**
  * Problem 4 (Binary Search - First and Last Occurrence)

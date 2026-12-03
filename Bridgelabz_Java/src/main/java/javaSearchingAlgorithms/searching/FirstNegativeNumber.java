@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.linearSearch;
+package javaSearchingAlgorithms.searching;
 
 /**
  * Problem 1 (Linear Search - First Negative Number)

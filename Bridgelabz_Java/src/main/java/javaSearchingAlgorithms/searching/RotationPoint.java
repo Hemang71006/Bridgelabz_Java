@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.binarySearch;
+package javaSearchingAlgorithms.searching;
 
 /**
  * Problem 1 (Binary Search - Find the Rotation Point)

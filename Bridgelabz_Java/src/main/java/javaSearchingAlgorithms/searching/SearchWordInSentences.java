@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.linearSearch;
+package javaSearchingAlgorithms.searching;
 
 /**
  * Problem 2 (Linear Search - Search Word in Sentences)

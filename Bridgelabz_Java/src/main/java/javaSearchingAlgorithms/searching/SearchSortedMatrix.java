@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.binarySearch;
+package javaSearchingAlgorithms.searching;
 
 /**
  * Problem 3 (Binary Search - Search a Sorted Matrix)

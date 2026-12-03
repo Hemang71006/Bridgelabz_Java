@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.searchingChallenge;
+package javaSearchingAlgorithms.searching;
 
 import java.util.Arrays;
 

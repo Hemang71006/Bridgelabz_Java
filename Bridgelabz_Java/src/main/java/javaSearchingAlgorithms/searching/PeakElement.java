@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.binarySearch;
+package javaSearchingAlgorithms.searching;
 
 /**
  * Problem 2 (Binary Search - Find the Peak Element)
