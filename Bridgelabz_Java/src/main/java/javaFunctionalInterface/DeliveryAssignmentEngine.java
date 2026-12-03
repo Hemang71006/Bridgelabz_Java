@@ -84,7 +84,7 @@ public class DeliveryAssignmentEngine {
         System.out.println("========== DELIVERY DISPATCH ==========");
         prioritizedDeliveries.forEach(delivery -> {
             double charge = finalCharge.apply(delivery);
-            System.out.println(delivery.id + " - " + delivery.priority + " - "
+            System.out.println(delivery.id + " - " + delivery.destination + " - " + delivery.priority + " - "
                     + delivery.distanceKm + " KM - "
                     + (charge == 0.0 ? "FREE" : String.format(java.util.Locale.ROOT, "%.2f", charge)));
         });
