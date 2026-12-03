@@ -1,4 +1,4 @@
-package javaInheritance.assistedProblems;
+package javaInheritance;
 
 /**
  * Problem 1: Animal Hierarchy

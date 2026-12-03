@@ -1,4 +1,4 @@
-package javaInheritance.hierarchicalInheritance;
+package javaInheritance;
 
 /**
  * Problem 1: Bank Account Types

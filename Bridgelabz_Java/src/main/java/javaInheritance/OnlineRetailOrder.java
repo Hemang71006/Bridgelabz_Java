@@ -1,4 +1,4 @@
-package javaInheritance.multilevelInheritance;
+package javaInheritance;
 
 /**
  * Problem 1: Online Retail Order Management

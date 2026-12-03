@@ -1,4 +1,4 @@
-package javaInheritance.hybridInheritance;
+package javaInheritance;
 
 /**
  * Problem 2: Vehicle Management System
@@ -8,13 +8,13 @@ package javaInheritance.hybridInheritance;
  * Date : 02-10-2026
  */
 
-class Vehicle {
+class ManagedVehicle {
 
     int maxSpeed;
     String model;
 
     // Constructor to initialize vehicle details
-    Vehicle(int maxSpeed, String model) {
+    ManagedVehicle(int maxSpeed, String model) {
         this.maxSpeed = maxSpeed;
         this.model = model;
     }
@@ -32,7 +32,7 @@ interface Refuelable {
     void refuel();
 }
 
-class ElectricVehicle extends Vehicle {
+class ElectricVehicle extends ManagedVehicle {
 
     ElectricVehicle(int maxSpeed, String model) {
         super(maxSpeed, model);
@@ -44,7 +44,7 @@ class ElectricVehicle extends Vehicle {
     }
 }
 
-class PetrolVehicle extends Vehicle implements Refuelable {
+class PetrolVehicle extends ManagedVehicle implements Refuelable {
 
     PetrolVehicle(int maxSpeed, String model) {
         super(maxSpeed, model);

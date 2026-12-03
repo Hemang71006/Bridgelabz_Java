@@ -1,4 +1,4 @@
-package javaInheritance.assistedProblems;
+package javaInheritance;
 
 /**
  * Problem 2: Employee Management System

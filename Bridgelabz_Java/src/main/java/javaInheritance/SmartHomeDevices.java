@@ -1,4 +1,4 @@
-package javaInheritance.singleInheritance;
+package javaInheritance;
 
 /**
  * Problem 2: Smart Home Devices

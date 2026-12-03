@@ -1,4 +1,4 @@
-package javaInheritance.hierarchicalInheritance;
+package javaInheritance;
 
 /**
  * Problem 2: School System with Different Roles
@@ -8,13 +8,13 @@ package javaInheritance.hierarchicalInheritance;
  * Date : 02-10-2026
  */
 
-class Person {
+class SchoolPerson {
 
     String name;
     int age;
 
     // Constructor to initialize person details
-    Person(String name, int age) {
+    SchoolPerson(String name, int age) {
         this.name = name;
         this.age = age;
     }
@@ -26,7 +26,7 @@ class Person {
     }
 }
 
-class Teacher extends Person {
+class Teacher extends SchoolPerson {
 
     String subject;
 
@@ -43,7 +43,7 @@ class Teacher extends Person {
     }
 }
 
-class Student extends Person {
+class Student extends SchoolPerson {
 
     String grade;
 
@@ -60,7 +60,7 @@ class Student extends Person {
     }
 }
 
-class Staff extends Person {
+class Staff extends SchoolPerson {
 
     String department;
 

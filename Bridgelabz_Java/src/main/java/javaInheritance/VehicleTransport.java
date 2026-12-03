@@ -1,4 +1,4 @@
-package javaInheritance.assistedProblems;
+package javaInheritance;
 
 /**
  * Problem 3: Vehicle and Transport System
@@ -8,13 +8,13 @@ package javaInheritance.assistedProblems;
  * Date : 02-10-2026
  */
 
-class Vehicle {
+class TransportVehicle {
 
     int maxSpeed;
     String fuelType;
 
     // Constructor to initialize vehicle details
-    Vehicle(int maxSpeed, String fuelType) {
+    TransportVehicle(int maxSpeed, String fuelType) {
         this.maxSpeed = maxSpeed;
         this.fuelType = fuelType;
     }
@@ -26,7 +26,7 @@ class Vehicle {
     }
 }
 
-class Car extends Vehicle {
+class Car extends TransportVehicle {
 
     int seatCapacity;
 
@@ -44,7 +44,7 @@ class Car extends Vehicle {
     }
 }
 
-class Truck extends Vehicle {
+class Truck extends TransportVehicle {
 
     double loadCapacity;
 
@@ -62,7 +62,7 @@ class Truck extends Vehicle {
     }
 }
 
-class Motorcycle extends Vehicle {
+class Motorcycle extends TransportVehicle {
 
     boolean hasGear;
 
@@ -84,15 +84,15 @@ public class VehicleTransport {
 
     public static void main(String[] args) {
 
-        // Store different subclass objects in a Vehicle array
-        Vehicle[] vehicles = {
+        // Store different subclass objects in a TransportVehicle array
+        TransportVehicle[] vehicles = {
                 new Car(180, "Petrol", 5),
                 new Truck(120, "Diesel", 10),
                 new Motorcycle(150, "Petrol", true)
         };
 
         // Call overridden methods using polymorphism
-        for (Vehicle vehicle : vehicles) {
+        for (TransportVehicle vehicle : vehicles) {
             vehicle.displayInfo();
             System.out.println();
         }

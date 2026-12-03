@@ -1,4 +1,4 @@
-package javaInheritance.hybridInheritance;
+package javaInheritance;
 
 /**
  * Problem 1: Restaurant Management System
@@ -8,13 +8,13 @@ package javaInheritance.hybridInheritance;
  * Date : 02-10-2026
  */
 
-class Person {
+class RestaurantPerson {
 
     String name;
     int id;
 
     // Constructor to initialize person details
-    Person(String name, int id) {
+    RestaurantPerson(String name, int id) {
         this.name = name;
         this.id = id;
     }
@@ -32,7 +32,7 @@ interface Worker {
     void performDuties();
 }
 
-class Chef extends Person implements Worker {
+class Chef extends RestaurantPerson implements Worker {
 
     Chef(String name, int id) {
         super(name, id);
@@ -45,7 +45,7 @@ class Chef extends Person implements Worker {
     }
 }
 
-class Waiter extends Person implements Worker {
+class Waiter extends RestaurantPerson implements Worker {
 
     Waiter(String name, int id) {
         super(name, id);

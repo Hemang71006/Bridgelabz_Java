@@ -1,4 +1,4 @@
-package javaInheritance.multilevelInheritance;
+package javaInheritance;
 
 /**
  * Problem 2: Educational Course Hierarchy

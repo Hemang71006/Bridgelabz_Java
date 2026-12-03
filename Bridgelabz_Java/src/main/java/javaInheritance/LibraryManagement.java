@@ -1,4 +1,4 @@
-package javaInheritance.singleInheritance;
+package javaInheritance;
 
 /**
  * Problem 1: Library Management with Books and Authors
