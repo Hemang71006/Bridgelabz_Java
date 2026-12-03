@@ -1,4 +1,4 @@
-package javaSearchingAlgorithms.inputStreamReader;
+package javaSearchingAlgorithms.fileHandling;
 
 import java.io.BufferedReader;
 import java.io.FileInputStream;
