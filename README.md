@@ -5,72 +5,375 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 
 ## Repository Structure
 
-- `main`: this README with daily task updates
-- `develop`: the Bridgelabz_Java project skeleton
+- `main` : this README with daily task updates
+- `develop` : empty Bridgelabz_Java project skeleton
 - `feature/*`: week-wise topic branches containing the solutions
 
 ## Daily Task Update
 
-|:---:|---|---|
-| 16-09-2026 | Reviewed Git fundamentals, practiced GitFlow, and solved introductory exercises. | None |
-| 17-09-2026 | Explored branch-based development and practiced the basic Git branch workflow. | None |
-| 18-09-2026 | Created the Java repository and organized its initial branch structure. | Needed a little extra time to configure branches and arrange the repository. |
-| 19-09-2026 | Practiced logical operators and conditional decision-making through Java exercises. | None |
-| 21-09-2026 | Studied control-flow statements and worked through the assigned problems. | None |
-| 22-09-2026 | Finished the remaining Control Flow levels and began 1D and 2D array exercises. | Pattern-based array questions needed additional practice. |
-| 23-09-2026 | Learned Java Methods and completed the Level 1 and Level 2 problem sets. | None |
-| 24-09-2026 | Applied methods to the Level 3 exercises. | None |
-| 25-09-2026 | Studied String fundamentals and worked on the first two levels of String problems. | None |
-| 26-09-2026 | Continued with Level 3 String tasks and practiced more involved text manipulation. | Complex String transformations took extra effort. |
-| 28-09-2026 | Solved additional String exercises and reviewed advanced String operations. | More practice with edge cases and advanced operations would help. |
-| 29-09-2026 | Completed Class and Object Level 1 and revisited earlier String problem-solving techniques. | None |
-| 30-09-2026 | Practiced classes, objects, constructors, access modifiers, and instance versus class members. | Constructor overloading and instance-versus-static fields were confusing. |
-| 01-10-2026 | Worked with `this`, `static`, `final`, `instanceof`, and object-model relationships. | None |
-| 02-10-2026 | Reviewed static behavior, studied inheritance, and continued object modeling. | None |
-| 03-10-2026 | Finished inheritance exercises and practiced polymorphism, abstraction, and encapsulation. | None |
-| 05-10-2026 | Reviewed OOP concepts using mixed practice questions. | Combining several OOP ideas in one scenario was challenging. |
-| 06-10-2026 | Began Data Structures and tried introductory Linked List problems. | None |
-| 07-10-2026 | Continued Linked List practice and explored Stack, Queue, and HashMap fundamentals. | None |
-| 08-10-2026 | Finished Linked List tasks and practiced Stack and Queue questions. | Selecting the best data structure for a problem was sometimes difficult. |
-| 09-10-2026 | Worked on Linear and Binary Search, StringBuilder, and StringBuffer exercises. | File-operation concepts needed more attention. |
-| 10-10-2026 | Finished pending assignments and started studying time and space complexity. | None |
-| 12-10-2026 | Reviewed linear data structures and began exploring the Java Collections Framework. | None |
-| 13-10-2026 | Practiced complexity questions and continued Collections Framework study. | The internal behavior of collections, including load factor, was difficult to follow. |
-| 14-10-2026 | Completed Java Collections problems and started exploring Java 8 features. | None |
-| 15-10-2026 | Completed the assigned Collections and Generics work. | None |
-| 17-10-2026 | Practiced Java Streams, lambdas, functional interfaces, and other Java 8 features. | Stream problems were challenging, and lambda and functional-interface concepts needed review. |
-| 19-10-2026 | Worked through Exception Handling and Regular Expression problems. | None |
-| 21-10-2026 | Started Java File I/O and explored its main classes and operations. | Understanding the different file-handling and I/O APIs took practice. |
-| 22-10-2026 | Studied I/O Streams and Java Annotations. | None |
-| 23-10-2026 | Learned design patterns and introductory software design principles. | Matching a pattern to a real-world use case was challenging. |
-| 24-10-2026 | Began studying Java Multithreading. | Synchronization and concurrent execution were difficult to understand. |
-| 26-10-2026 | Set up SQL and practiced basic query commands while preparing for a review. | None |
-| 27-10-2026 | Practiced SQL commands and database operations using a classroom problem. | Queries with multiple conditions and operations needed more practice. |
-| 28-10-2026 | Started working with JDBC alongside SQL. | None |
-| 29-10-2026 | Continued JDBC and SQL exercises. | None |
-| 30-10-2026 | Practiced additional JDBC and SQL concepts. | None |
-| 31-10-2026 | Began learning Spring and its core structure. | The Spring architecture and its main components were challenging at first. |
-| 02-11-2026 | Studied Dependency Injection and Inversion of Control and built CRUD applications. | None |
-| 03-11-2026 | Reviewed Spring Boot and JDBC concepts. | Integrating JDBC with Spring Boot needs further practice. |
-| 04-11-2026 | Continued reviewing Spring Boot, JDBC, and annotation usage. | Applying annotations in practical scenarios was difficult. |
-| 05-11-2026 | Practiced Spring Boot and JDBC review topics. | None |
-| 06-11-2026 | Reviewed Spring, Spring Boot, DBMS, and JDBC together. | None |
-| 11-11-2026 | Learned about DTOs, exception handling, logging, and filter chains in Spring. | Tracing request flow through filters and exception handling took effort. |
-| 12-11-2026 | Explored Spring AOP and Spring JPA. | None |
-| 13-11-2026 | Completed an advanced Spring Boot review and applied concepts in project work. | Combining multiple Spring Boot concepts in a project was challenging. |
-| 14-11-2026 | Worked on the Hospital Management application and other project tasks. | Integrating modules and managing dependencies required extra effort. |
-| 16-11-2026 | Continued project work and began studying frontend development. | None |
-| 17-11-2026 | Practiced foundational HTML and CSS concepts. | None |
-| 18-11-2026 | Continued learning and applying HTML and CSS. | None |
-| 19-11-2026 | Practiced more HTML and CSS topics. | None |
-| 20-11-2026 | Worked with HTML, CSS, and introductory JavaScript. | None |
-| 21-11-2026 | Continued HTML, CSS, and JavaScript practice. | JavaScript functions, events, and asynchronous behavior caused some confusion. |
-| 23-11-2026 | Started React and studied Props, Hooks, State, the Virtual DOM, and Components. | None |
-| 24-11-2026 | Practiced React concepts including Props, Hooks, State, Virtual DOM, and Components. | None |
-| 25-11-2026 | Learned Conditional Rendering, Bootstrap, and Higher Order Components. | Applying Bootstrap within React needed clarification. |
-| 26-11-2026 | Explored React Table, React Grid, and jQuery Grid. | None |
-| 27-11-2026 | Reviewed React and contributed to the Fundoo Frontend project. | Integrating components and sharing state across the app were challenging. |
-| 28-11-2026 | Started Python and completed the Fundoo Frontend work. | Adjusting to Python syntax and comparing it with JavaScript and Java took practice. |
-| 30-11-2026 | Studied and practiced Python Lists, Tuples, and Dictionaries. | Hard-level exercises were challenging. |
-| 01-12-2026 | Continued Python collection problems and completed Topics 2 and 3. | None |
-| 02-12-2026 | Practiced Python Functions and Methods and completed Topics 4 and 5. | None |
+### Day 24 — 15 Oct 2026
+
+**What I have done**
+- Learned and practiced Java Streams for processing collections
+- Used operations such as filtering, mapping and sorting
+- Practiced combining Streams with Lambda Expressions
+
+**What I will do**
+- Revise Generics, Lambda Expressions and Streams
+- Practice more collection-processing problems
+
+**Issues faced**
+- Faced some difficulty understanding intermediate and terminal Stream operations
+
+---
+
+### Day 23 — 14 Oct 2026
+
+**What I have done**
+- Completed Java Generics assignment
+- Practiced generic classes, methods, bounds and wildcards
+- Learned and practiced Lambda Expressions and functional interfaces
+
+**What I will do**
+- Learn and practice Java Streams
+- Apply Streams and Lambda Expressions to collections
+
+**Issues faced**
+- Faced some difficulty understanding bounded wildcards and Lambda Expressions
+
+---
+
+### Day 22 — 13 Oct 2026
+
+**What I have done**
+- Completed and practiced Java Collections assignments
+- Worked with List, Set, Queue and Map
+- Practiced collection operations and implementations
+
+**What I will do**
+- Learn Java Generics and Lambda Expressions
+- Practice generic classes, methods and functional interfaces
+
+**Issues faced**
+- Faced some difficulty understanding the differences between Collection interfaces and their implementations
+
+---
+
+### Day 21 — 12 Oct 2026
+
+**What I have done**
+- Completed Runtime Analysis and Big O Notation assignment
+- Practiced analyzing time and space complexity
+- Compared the performance of different algorithms
+
+**What I will do**
+- Learn and practice Java Collections
+- Work with List, Set, Queue and Map
+
+**Issues faced**
+- Faced some difficulty analyzing time and space complexity for different algorithms
+
+---
+
+### Day 20 — 09 Oct 2026
+
+**What I have done**
+- Completed and pushed Java StringBuilder, StringBuffer, FileReader, BufferedReader and InputStreamReader assignments
+- Practiced string manipulation, efficient concatenation and file handling
+- Compared StringBuilder and StringBuffer performance using `System.nanoTime()`
+- Practiced reading files using FileReader and InputStreamReader
+
+**What I will do**
+- Practice runtime analysis and Big O notation
+- Compare the performance of different algorithms and data structures
+
+**Issues faced**
+- Faced some difficulty understanding the differences between StringBuilder and StringBuffer
+- Faced some difficulty handling file paths and comparing file-reading performance
+
+---
+
+### Day 19 — 08 Oct 2026
+
+**What I have done**
+- Completed and pushed Java Searching Algorithms assignments
+- Practiced Linear Search and Binary Search
+- Practiced finding elements and the first and last occurrences of a target
+- Compared searching algorithms and their time complexities
+
+**What I will do**
+- Practice Java StringBuilder and StringBuffer
+- Learn file handling using FileReader, BufferedReader and InputStreamReader
+
+**Issues faced**
+- Faced some difficulty understanding binary search boundaries and updating the search range
+- Faced some difficulty understanding why Binary Search requires sorted data
+
+---
+
+### Day 18 — 07 Oct 2026
+
+**What I have done**
+- Completed and pushed Java Sorting Algorithms assignments
+- Practiced Bubble Sort, Insertion Sort, Selection Sort, Merge Sort, Quick Sort, Heap Sort and Counting Sort
+- Practiced sorting arrays in ascending order using different algorithms
+- Learned about the time complexity and performance differences of sorting algorithms
+
+**What I will do**
+- Practice Linear Search and Binary Search
+- Improve my understanding of searching algorithms and their time complexities
+
+**Issues faced**
+- Faced some difficulty understanding the working of Merge Sort and Quick Sort
+- Faced some difficulty understanding the time complexity differences between sorting algorithms
+
+---
+
+### Day 17 — 06 Oct 2026
+
+**What I have done**
+- Completed and pushed Java Linked List assignments
+- Practiced singly linked list insertion, deletion, traversal and searching operations
+- Practiced reversing linked lists and finding middle elements
+- Revised linked list implementation and node references
+
+**What I will do**
+- Practice Java Sorting Algorithms
+- Learn different sorting techniques and their time complexities
+
+**Issues faced**
+- Faced some difficulty managing node references during insertion and deletion
+- Faced some difficulty updating links correctly while reversing a linked list
+
+---
+
+### Day 14 — 03 Oct 2026
+
+**What I have done**
+- Completed and pushed Encapsulation, Abstraction, Polymorphism, Interface and Abstract Class assignments
+- Practiced encapsulation, abstract classes, interfaces, method overloading and method overriding
+
+**What I will do**
+- Continue with upcoming Java OOP assignments
+- Practice the concepts covered in the assignments
+
+**Issues faced**
+- Faced some difficulty understanding the differences between abstract classes and interfaces
+- Faced some difficulty understanding runtime polymorphism and method overriding
+
+---
+
+### Day 13 — 02 Oct 2026
+
+**What I have done**
+- Completed and pushed Java Inheritance assignment
+- Practiced single, multilevel, hierarchical and hybrid inheritance using interfaces
+
+**What I will do**
+- Learn and practice encapsulation and abstraction
+- Work on upcoming OOP assignments
+
+**Issues faced**
+- Faced some difficulty understanding different types of inheritance
+- Faced some difficulty understanding hybrid inheritance using interfaces
+
+---
+
+### Day 12 — 01 Oct 2026
+
+**What I have done**
+- Completed and pushed Java Object Modeling coding and diagram assignments
+- Practiced class, object, sequence diagrams and association, aggregation and composition relationships
+
+**What I will do**
+- Learn and practice Java Inheritance
+- Work on upcoming OOP assignments
+
+**Issues faced**
+- Faced some difficulty understanding association, aggregation and composition
+- Faced some difficulty creating and aligning UML diagrams
+
+---
+
+### Day 11 — 30 Sep 2026
+
+**What I have done**
+- Completed Java `this`, `static`, `final` and `instanceof` practice problems
+- Practiced using `this` for instance variables and constructor parameters
+- Practiced static variables and methods
+- Practiced final variables and type checking using `instanceof`
+
+**What I will do**
+- Revise Java OOP concepts learned so far
+- Practice questions based on `this`, `static`, `final` and `instanceof`
+
+**Issues faced**
+- Faced some difficulty understanding the difference between instance and static members
+- Faced some difficulty understanding how `final` and `instanceof` work in different situations
+
+---
+
+### Day 10 — 29 Sep 2026
+
+**What I have done**
+- Completed Java Constructors practice problems
+- Practiced default, parameterized and copy constructors
+- Practiced constructor overloading and constructor chaining
+- Practiced instance vs class variables and methods
+- Practiced access modifiers and inheritance
+
+**What I will do**
+- Learn and practice `this`, `static`, `final` and `instanceof`
+- Revise constructors and access modifiers
+
+**Issues faced**
+- Faced some difficulty understanding constructor chaining
+- Faced some difficulty understanding the difference between instance and class variables
+
+---
+
+### Day 09 — 28 Sep 2026
+
+**What I have done**
+- Completed Java String Extras practice problems
+- Completed Java Class and Object Level 1 and Level 2 assignments
+- Practiced string manipulation and additional string-based problems
+- Practiced creating classes and objects, fields, constructors and methods
+
+**What I will do**
+- Learn Java Constructors concepts
+- Practice constructor overloading, constructor chaining and access modifiers
+
+**Issues faced**
+- Faced some difficulty understanding how classes and objects work together
+- Faced some difficulty understanding object creation and constructor usage
+
+---
+
+### Day 08 — 26 Sep 2026
+
+**What I have done**
+- Completed the remaining Java Strings Level 2 assignment
+- Completed Java Strings Level 3 assignment
+- Practiced string manipulation, character frequency, palindrome, anagram, calendar and deck of cards problems
+
+**What I will do**
+- Revise Java concepts learned so far
+- Practice coding problems based on Java fundamentals, arrays, methods and strings
+
+**Issues faced**
+- Faced some difficulty understanding character frequency and nested loop based string problems
+
+---
+
+### Day 07 — 25 Sep 2026
+
+**What I have done**
+- Learned Java Strings concepts
+- Completed Java Strings Level 1 assignment
+- Completed some questions from Java Strings Level 2
+- Practiced string comparison, substring, character handling, exceptions, string length, word splitting and character classification
+
+**What I will do**
+- Complete the remaining Java Strings Level 2 questions
+- Practice Java Strings Level 3 problems
+
+**Issues faced**
+- Faced some difficulty understanding string manipulation and handling characters using `charAt()`
+
+---
+
+### Day 06 — 24 Sep 2026
+
+**What I have done**
+- Completed Java Methods Level 3 assignment
+- Practiced methods with arrays, number properties, recursion, OTP generation, calendar, mathematical calculations, employee bonus, student scorecard and matrix operations
+
+**What I will do**
+- Learn Java Strings concepts
+- Practice string-based problems and manipulation
+
+**Issues faced**
+- Faced some difficulty handling multiple methods together and implementing matrix operations using methods
+
+---
+
+### Day 05 — 23 Sep 2026
+
+**What I have done**
+- Learned Java Methods concepts
+- Completed Java Methods Level 1 and Level 2 assignments
+- Practiced creating methods, passing parameters, returning values and using static methods
+- Practiced recursion, unit conversion, number checking, arrays and mathematical calculations
+
+**What I will do**
+- Complete Java Methods Level 3 assignment
+- Practice methods with arrays and mathematical problems
+
+**Issues faced**
+- Faced some difficulty understanding when to use static and non-static methods
+- Faced some difficulty handling multiple methods and returning arrays from methods
+
+---
+
+### Day 04 — 22 Sep 2026
+
+**What I have done**
+- Learned Java Arrays concepts
+- Completed Java Arrays Level 1 and Level 2 assignments
+- Practiced 1D arrays, 2D arrays, array traversal, searching, digit frequency and other array-based problems
+
+**What I will do**
+- Practice array-based problem solving
+- Improve my understanding of 1D and 2D arrays
+
+**Issues faced**
+- Faced some difficulty working with 2D arrays and handling array size and input correctly
+
+---
+
+### Day 03 — 21 Sep 2026
+
+**What I have done**
+- Learned Java Control Flow concepts
+- Completed Control Flow Level 1, Level 2 and Level 3 assignments
+- Practiced if-else, switch, for loop, while loop, break and logical operators
+
+**What I will do**
+- Practice writing programs using different control flow statements
+- Improve problem-solving using conditions and loops
+
+**Issues faced**
+- Faced some difficulty understanding the flow of nested conditions and choosing the correct loop for different problems
+
+---
+
+### Day 02 — 19 Sep 2026
+
+**What I have done**
+- Learned basic Java programming concepts
+- Completed Java Programming Elements Level 1 and Level 2 assignments
+- Practiced variables, data types, user input, arithmetic operations and basic calculations
+
+**What I will do**
+- Practice the Java concepts learned through the assignments
+- Improve my understanding of Java syntax and problem solving
+
+**Issues faced**
+- Faced some difficulty understanding type conversion and applying the correct data types in calculations
+
+---
+
+### Day 01 — 18 Sep 2026
+
+**What I have done**
+- Set up the repository with main, develop and feature branches
+- Completed the Java programming assignment
+  (feature/core-programming > javaProgrammingElements)
+
+**What I will do**
+- Learn more Java concepts
+- Work on the upcoming assignments
+
+**Issues faced**
+- None
