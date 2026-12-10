@@ -75,3 +75,9 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 | 30-11-2026 | Studied and practiced Python Lists, Tuples, and Dictionaries. | Hard-level exercises were challenging. |
 | 01-12-2026 | Continued Python collection problems and completed Topics 2 and 3. | None |
 | 02-12-2026 | Practiced Python Functions and Methods and completed Topics 4 and 5. | None |
+| 03-12-2026 | Practiced Python questions on completed topics and moved on to the next topics. | None |
+| 04-12-2026 | Learned and practiced Python OOP and completed the questions from Topics 6 and 7. | Found it challenging to apply OOP concepts to hard-level problems. |
+| 05-12-2026 | Practiced more Python inheritance questions and started learning polymorphism. | Needed more practice understanding how inheritance and polymorphism work together. |
+| 07-12-2026 | Completed the pending Python tasks and studied the basic flow of FastAPI. | Understanding how FastAPI handles requests and routes took some time. |
+| 08-12-2026 | Received the Python review and revised the first worksheet. | None |
+| 09-12-2026 | Started the workbook projects based on FastAPI and the Requests library. | Using the Requests library and handling API responses needed more practice. |
